@@ -54,7 +54,7 @@
 | #17 | [mallocで配列を確保！初期化はどうする？](https://youtu.be/sdjV4kH4nL8)| [17_malloc](samples/17_malloc)|
 | #18 | [freeとは？メモリ解放のしくみと注意点](https://youtu.be/J8fF-cfFlhE)| [18_free](samples/18_free)|
 | #19 | [ダングリングポインタとは？](https://youtu.be/gPHBpsI33GQ) | [19_dangling_pointer](samples/19_dangling_pointer) |
-| #20 | 関数呼び出しとスタック〜引数とローカル変数はどう管理される？〜（動画公開準備中） | [20_function_stack](samples/20_function_stack) |
+| #20 | [関数呼び出しとスタック〜引数とローカル変数はどう管理される？〜](https://youtu.be/6Hf3YCJ_YWw) | [20_function_stack](samples/20_function_stack) |
 
 
 
