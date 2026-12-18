@@ -4,7 +4,7 @@
 
 シリーズ第21回。
 
-YouTube：動画公開準備中
+YouTube：[関数で変数を書き換えるには？swap関数で理解するポインタ引数](https://youtu.be/aoIXGieVP8Q)
 
 ## この回で学ぶこと
 
@@ -208,7 +208,7 @@ scanf("%d", &n);
 - [第6回：C言語最大の壁「ポインタ」まずは正体を知ろう](../06_pointer_basic/)（[公開動画](https://youtu.be/Md3QmBft3w0)）
 - [第19回：ダングリングポインタとは？](../19_dangling_pointer/)（[公開動画](https://youtu.be/gPHBpsI33GQ)）
 - [第20回：関数呼び出しとスタック](../20_function_stack/)（[公開動画](https://youtu.be/6Hf3YCJ_YWw)）
-- 第21回：関数で変数を書き換えるには？（この教材）
+- 第21回：関数で変数を書き換えるには？（この教材。[公開動画](https://youtu.be/aoIXGieVP8Q)）
 
 ## 参考資料
 
